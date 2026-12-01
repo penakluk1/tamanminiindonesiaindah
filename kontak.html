@@ -42,7 +42,8 @@
     </div>
     <div id="isi" class="kotak">
       <h2>Kirim Pesan</h2>
-      <form class="kontak" action="mailto:info@contoh.go.id" method="post" enctype="text/plain">
+    
+<form class="kontak" id="formWA">
         <label for="nama">Nama</label>
         <input type="text" id="nama" name="nama" required>
 
@@ -55,6 +56,16 @@
         <button type="submit">Kirim</button>
       </form>
 
+      <script>
+        document.getElementById("formWA").addEventListener("submit", function (e) {
+          e.preventDefault();
+          var nama = document.getElementById("nama").value;
+          var email = document.getElementById("email").value;
+          var pesan = document.getElementById("pesan").value;
+          var teks = "Halo, saya " + nama + " (" + email + ").\n\n" + pesan;
+          window.open("https://wa.me/6287881904641?text=" + encodeURIComponent(teks), "_blank");
+        });
+      </script>
       <div class="item" style="margin-top: 16px;">
         <h3>Alamat</h3>
         <p>Jl. Taman Mini Indonesia Indah, Ceger, Kec. Cipayung, Kota Jakarta Timur, DKI Jakarta 13820</p>
