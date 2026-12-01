@@ -1,0 +1,74 @@
+<html>
+<head>
+  <title>Kontak - Portal Wisata Taman Mini</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="baris">
+    <div id="menu" class="kotak">
+      <a href="index.html">Beranda</a>
+      <a href="atraksi.html">Atraksi</a>
+      <a href="informasi.html">Informasi</a>
+      <a href="kontak.html" class="aktif">Kontak</a>
+    </div>
+    <div id="pencarian" class="kotak">
+      <form>
+        <input type="text" placeholder="Pencarian">
+        <button type="submit">Cari</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="baris">
+    <div id="logo" class="kotak">
+    <img src="logo.png" alt="Logo Taman Mini" class="gambar-logo">
+      <b>Taman Mini Indonesia Indah</b>
+    </div>
+    <div id="header" class="kotak">
+      <h1>Hubungi Kami</h1>
+      <p>Kirim saran atau pertanyaan tentang kunjungan Anda.</p>
+    </div>
+  </div>
+
+  <div class="baris">
+    <div id="recent" class="kotak">
+      <h3>Recent Post</h3>
+      <ul>
+        <li><a href="informasi.html">Harga tiket masuk</a></li>
+        <li><a href="informasi.html">Jam buka</a></li>
+        <li><a href="informasi.html">Cara menuju lokasi</a></li>
+        <li><a href="informasi.html">Tips berkunjung</a></li>
+      </ul>
+    </div>
+    <div id="isi" class="kotak">
+      <h2>Kirim Pesan</h2>
+      <form class="kontak" action="mailto:info@contoh.go.id" method="post" enctype="text/plain">
+        <label for="nama">Nama</label>
+        <input type="text" id="nama" name="nama" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan" name="pesan" rows="5" required></textarea>
+
+        <button type="submit">Kirim</button>
+      </form>
+
+      <div class="item" style="margin-top: 16px;">
+        <h3>Alamat</h3>
+        <p>Jl. Taman Mini Indonesia Indah, Ceger, Kec. Cipayung, Kota Jakarta Timur, DKI Jakarta 13820</p>
+        <p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Taman+Mini+Indonesia+Indah+Jakarta" target="_blank" rel="noopener">Buka di Google Maps</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer" class="kotak">
+    <p>&copy; Wisata Taman Mini</p>
+  </div>
+
+</div>
+</body>
+</html>
